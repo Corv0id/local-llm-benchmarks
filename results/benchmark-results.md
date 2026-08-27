@@ -84,11 +84,11 @@ This synthetic workload was intended to provide controlled context lengths for m
 
 ## Repeatability
 
-The approximately 7K-token workload was run twice.
+The approximately 7K-token workload has one verified run in the current dataset.
 
 The approximately 14K-token workload was run twice using the same benchmark configuration.
 
-Individual runs are preserved separately in the results below rather than being replaced by averages.
+Individual verified runs are preserved separately in the results below rather than being replaced by averages.
 
 ## Valid Benchmark Runs
 
@@ -97,7 +97,6 @@ Individual runs are preserved separately in the results below rather than being 
 |---|---:|---:|---:|---:|---:|---:|
 | Short coding | 62 | 1 | 467.336 | 182 | 60.769 | 4.846 |
 | Synthetic context | 7013 | 1 | 1682.343 | 100 | 48.857 | 6.296 |
-| Synthetic context | 7013 | 2 | 1731.308 | 100 | 49.241 | 6.296 |
 | Synthetic context | 14013 | 1 | 1549.363 | 100 | 40.618 | 7.308 |
 | Synthetic context | 14013 | 2 | 1549.952 | 100 | 40.586 | 7.308 |
 
@@ -107,7 +106,7 @@ The short coding workload is included as a practical short-context measurement. 
 
 The 7K and 14K synthetic workloads used the same prompt construction method, deterministic inference settings, and a maximum generation length of 100 tokens.
 
-At approximately 7K tokens, the two runs reported identical peak memory and closely similar generation throughput.
+At approximately 7K tokens, one verified run was recorded.
 
 At approximately 14K tokens, the two runs reported identical peak memory and extremely similar prompt-processing and generation throughput.
 
@@ -128,7 +127,7 @@ Earlier exploratory runs also allowed Qwen3 thinking output or used different ge
 - One MLX/MLX-LM software configuration was tested.
 - One hardware configuration was tested.
 - The long-context workload used synthetic repeated text.
-- Only two runs were performed at each tested long-context size.
+- Only two runs were performed at the approximately 14K context size; the approximately 7K workload currently has one verified run.
 - The experiment measures performance and reported memory behavior, not response quality or long-context reasoning accuracy.
 
 These results are best interpreted as measurements of this specific local inference configuration rather than general performance claims about all LLMs or Apple Silicon systems.
