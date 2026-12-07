@@ -66,7 +66,11 @@ Peak memory is the peak memory value reported by MLX-LM during the run. This exp
 
 ### Short coding workload
 
-A short software-engineering prompt asked the model to implement a Python merge_intervals function.
+A short software-engineering prompt asked the model to implement a Python merge_intervals function:
+
+    Write a Python function merge_intervals(intervals: list[list[int]]) -> list[list[int]] that merges all overlapping intervals and returns them sorted by start. Include a short docstring and an example.
+
+It was run with `benchmarks/run_short_coding_benchmark.sh` using `--max-tokens 512`. The model stopped on its own after 360 tokens in both runs.
 
 ### Synthetic context-scaling workload
 
@@ -80,7 +84,7 @@ This synthetic workload was intended to provide controlled context lengths for m
 
 ## Repeatability
 
-The approximately 7K-token and 14K-token workloads were each run twice using the same benchmark configuration.
+The short coding, approximately 7K-token and approximately 14K-token workloads were each run twice using the same benchmark configuration.
 
 Individual verified runs are preserved separately in the results below rather than being replaced by averages.
 
@@ -88,7 +92,8 @@ Individual verified runs are preserved separately in the results below rather th
 
 | Workload | Prompt tokens | Run | Prompt processing (tok/s) | Generated tokens | Generation (tok/s) | Peak memory (GB) |
 |---|---:|---:|---:|---:|---:|---:|
-| Short coding | 62 | 1 | 467.336 | 182 | 60.769 | 4.846 |
+| Short coding | 51 | 1 | 314.530 | 360 | 60.733 | 4.809 |
+| Short coding | 51 | 2 | 378.830 | 360 | 60.584 | 4.809 |
 | Synthetic context | 7013 | 1 | 1682.343 | 100 | 48.857 | 6.296 |
 | Synthetic context | 7013 | 2 | 1731.308 | 100 | 49.241 | 6.296 |
 | Synthetic context | 14013 | 1 | 1549.363 | 100 | 40.618 | 7.308 |
@@ -96,7 +101,9 @@ Individual verified runs are preserved separately in the results below rather th
 
 ## Notes on the Results
 
-The short coding workload is included as a practical short-context measurement. It used a different prompt and generated 182 tokens, so it should not be interpreted as a perfectly controlled context-scaling comparison with the synthetic 7K and 14K workloads.
+The short coding workload is included as a practical short-context measurement. It used a different prompt and generated 360 tokens, so it should not be interpreted as a perfectly controlled context-scaling comparison with the synthetic 7K and 14K workloads.
+
+With only 51 prompt tokens, prompt processing finishes in a fraction of a second, so its throughput figure is sensitive to fixed overheads and varied noticeably between runs (314 vs 379 tok/s). Generation throughput and peak memory were consistent across both runs.
 
 The 7K and 14K synthetic workloads used the same prompt construction method, deterministic inference settings, and a maximum generation length of 100 tokens.
 
@@ -109,6 +116,8 @@ This experiment does not isolate the KV cache from other sources of runtime memo
 ## Excluded Exploratory Runs
 
 An earlier attempt to run the synthetic long-context benchmark used `python` instead of `uv run python`. The shell returned `command not found`, so the intended long prompt was not generated and MLX-LM processed only 12 prompt tokens. That run is excluded from the benchmark dataset.
+
+An earlier short coding run (62 prompt tokens, 182 generated tokens) was replaced because its exact prompt was not recorded and it could not be reproduced.
 
 Earlier exploratory runs also allowed Qwen3 thinking output or used different generation settings. Those runs were useful for investigating the model and chat-template configuration but are excluded from the controlled benchmark dataset.
 

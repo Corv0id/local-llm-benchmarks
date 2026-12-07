@@ -52,6 +52,7 @@ Controlled benchmark runs used:
 - Seed: 42
 - Thinking disabled
 - 100 maximum generated tokens for the controlled long-context workloads
+- 512 maximum generated tokens for the short coding workload
 
 Thinking was disabled using:
 
@@ -63,7 +64,8 @@ Prompt length was recorded from the token count reported by MLX-LM after tokeniz
 
 | Workload | Prompt tokens | Prompt processing | Generation | Peak memory |
 |---|---:|---:|---:|---:|
-| Short coding | 62 | 467.336 tok/s | 60.769 tok/s | 4.846 GB |
+| Short coding, run 1 | 51 | 314.530 tok/s | 60.733 tok/s | 4.809 GB |
+| Short coding, run 2 | 51 | 378.830 tok/s | 60.584 tok/s | 4.809 GB |
 | Synthetic context, run 1 | 7,013 | 1,682.343 tok/s | 48.857 tok/s | 6.296 GB |
 | Synthetic context, run 2 | 7,013 | 1,731.308 tok/s | 49.241 tok/s | 6.296 GB |
 | Synthetic context, run 1 | 14,013 | 1,549.363 tok/s | 40.618 tok/s | 7.308 GB |
@@ -136,6 +138,10 @@ The script uses the controlled benchmark configuration:
 
 The exact prompt token count should be taken from the MLX-LM output for each run.
 
+The short coding workload can be reproduced with:
+
+    ./benchmarks/run_short_coding_benchmark.sh
+
 ### Regenerating the Charts
 
 Charts are generated from `results/benchmark-results.csv`:
@@ -166,7 +172,8 @@ The results should not be generalized to all models, quantizations, runtimes, or
     ├── pyproject.toml
     ├── uv.lock
     ├── benchmarks/
-    │   └── run_context_benchmark.sh
+    │   ├── run_context_benchmark.sh
+    │   └── run_short_coding_benchmark.sh
     ├── scripts/
     │   └── plot_results.py
     └── results/
