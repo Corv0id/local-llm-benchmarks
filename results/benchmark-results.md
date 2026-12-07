@@ -14,13 +14,9 @@ The experiment was performed on one Apple Silicon machine using one model, one q
 
 ## Hardware
 
-- Machine: MacBook Pro 14-inch
 - Chip: Apple M5 Pro
-- CPU: 18-core
 - GPU: 20-core
 - Unified memory: 48 GB
-- Storage: 1 TB SSD
-- Architecture: Apple Silicon / ARM64
 
 ## Software Environment
 
@@ -84,19 +80,17 @@ This synthetic workload was intended to provide controlled context lengths for m
 
 ## Repeatability
 
-The approximately 7K-token workload has one verified run in the current dataset.
-
-The approximately 14K-token workload was run twice using the same benchmark configuration.
+The approximately 7K-token and 14K-token workloads were each run twice using the same benchmark configuration.
 
 Individual verified runs are preserved separately in the results below rather than being replaced by averages.
 
 ## Valid Benchmark Runs
 
-
 | Workload | Prompt tokens | Run | Prompt processing (tok/s) | Generated tokens | Generation (tok/s) | Peak memory (GB) |
 |---|---:|---:|---:|---:|---:|---:|
 | Short coding | 62 | 1 | 467.336 | 182 | 60.769 | 4.846 |
 | Synthetic context | 7013 | 1 | 1682.343 | 100 | 48.857 | 6.296 |
+| Synthetic context | 7013 | 2 | 1731.308 | 100 | 49.241 | 6.296 |
 | Synthetic context | 14013 | 1 | 1549.363 | 100 | 40.618 | 7.308 |
 | Synthetic context | 14013 | 2 | 1549.952 | 100 | 40.586 | 7.308 |
 
@@ -106,9 +100,7 @@ The short coding workload is included as a practical short-context measurement. 
 
 The 7K and 14K synthetic workloads used the same prompt construction method, deterministic inference settings, and a maximum generation length of 100 tokens.
 
-At approximately 7K tokens, one verified run was recorded.
-
-At approximately 14K tokens, the two runs reported identical peak memory and extremely similar prompt-processing and generation throughput.
+At both tested context sizes, the two runs reported identical peak memory and closely matching generation throughput. Prompt-processing throughput was nearly identical at approximately 14K tokens and varied by about 3% at approximately 7K tokens.
 
 The results show an observed increase in MLX-reported peak memory and a decrease in generation throughput as the tested synthetic context increased from approximately 7K to 14K tokens.
 
@@ -127,7 +119,7 @@ Earlier exploratory runs also allowed Qwen3 thinking output or used different ge
 - One MLX/MLX-LM software configuration was tested.
 - One hardware configuration was tested.
 - The long-context workload used synthetic repeated text.
-- Only two runs were performed at the approximately 14K context size; the approximately 7K workload currently has one verified run.
+- Only two runs were performed at each tested long-context size.
 - The experiment measures performance and reported memory behavior, not response quality or long-context reasoning accuracy.
 
 These results are best interpreted as measurements of this specific local inference configuration rather than general performance claims about all LLMs or Apple Silicon systems.

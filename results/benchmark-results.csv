@@ -1,5 +1,6 @@
 workload,prompt_tokens,run,prompt_processing_tok_s,generated_tokens,generation_tok_s,peak_memory_gb
 short_coding,62,1,467.336,182,60.769,4.846
 synthetic_context,7013,1,1682.343,100,48.857,6.296
+synthetic_context,7013,2,1731.308,100,49.241,6.296
 synthetic_context,14013,1,1549.363,100,40.618,7.308
 synthetic_context,14013,2,1549.952,100,40.586,7.308

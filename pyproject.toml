@@ -1,7 +1,7 @@
 [project]
 name = "local-llm"
 version = "0.1.0"
-description = "Add your description here"
+description = "Reproducible local LLM inference benchmarks on Apple Silicon using MLX."
 readme = "README.md"
 authors = [
     { name = "Corv0id", email = "226981474+Corv0id@users.noreply.github.com" }

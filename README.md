@@ -26,13 +26,9 @@ The longer-term goal is to use this local environment as a foundation for experi
 
 ## Hardware
 
-- MacBook Pro 14-inch
 - Apple M5 Pro
-- 18-core CPU
 - 20-core GPU
 - 48 GB unified memory
-- 1 TB SSD
-- Apple Silicon / ARM64
 
 ## Software Stack
 
@@ -116,54 +112,9 @@ The project uses uv and includes:
 
 The exact benchmark configuration and individual measurements are preserved in the results documentation.
 
-Benchmark scripts will be added as the experiment evolves so the controlled workloads can be rerun without manually reconstructing commands.
+The controlled long-context workloads can be rerun with the benchmark script below.
 
-## Limitations
-
-These measurements apply only to this specific experiment:
-
-- One hardware configuration
-- One model
-- One quantization
-- One MLX/MLX-LM software configuration
-- Synthetic repeated-text long-context workloads
-- Two runs at each tested long-context size
-
-The results should not be generalized to all models, quantizations, runtimes, or Apple Silicon machines.
-
-## Project Structure
-
-    .
-    ├── README.md
-    ├── pyproject.toml
-    ├── uv.lock
-    ├── results/
-    │   └── benchmark-results.md
-    ├── benchmarks/
-    ├── scripts/
-    └── docs/
-
-Some directories shown above will be added as the project evolves.
-
-## Future Work
-
-Potential next steps include:
-
-- Reusable benchmark scripts
-- Structured benchmark data for analysis
-- Result visualizations
-- Additional controlled inference experiments
-- Local LLM security experiments
-- Prompt injection evaluation
-- Jailbreak evaluation
-- RAG security experiments
-- Agent and tool security experiments
-
-## Scope
-
-This repository documents a reproducible engineering and learning project. It is not presented as novel scientific research or as a comprehensive benchmark of Apple Silicon or large language model performance.
-
-## Running the Context Benchmark
+### Running the Context Benchmark
 
 The synthetic context benchmark can be reproduced with:
 
@@ -184,3 +135,56 @@ The script uses the controlled benchmark configuration:
 - Thinking: disabled
 
 The exact prompt token count should be taken from the MLX-LM output for each run.
+
+### Regenerating the Charts
+
+Charts are generated from `results/benchmark-results.csv`:
+
+    uv run python scripts/plot_results.py
+
+![Context length vs peak memory](results/charts/context_vs_peak_memory.png)
+
+![Context length vs generation speed](results/charts/context_vs_generation_speed.png)
+
+## Limitations
+
+These measurements apply only to this specific experiment:
+
+- One hardware configuration
+- One model
+- One quantization
+- One MLX/MLX-LM software configuration
+- Synthetic repeated-text long-context workloads
+- Two runs at each tested long-context size
+
+The results should not be generalized to all models, quantizations, runtimes, or Apple Silicon machines.
+
+## Project Structure
+
+    .
+    ├── README.md
+    ├── pyproject.toml
+    ├── uv.lock
+    ├── benchmarks/
+    │   └── run_context_benchmark.sh
+    ├── scripts/
+    │   └── plot_results.py
+    └── results/
+        ├── benchmark-results.csv
+        ├── benchmark-results.md
+        └── charts/
+
+## Future Work
+
+Potential next steps include:
+
+- Additional controlled inference experiments
+- Local LLM security experiments
+- Prompt injection evaluation
+- Jailbreak evaluation
+- RAG security experiments
+- Agent and tool security experiments
+
+## Scope
+
+This repository documents a reproducible engineering and learning project. It is not presented as novel scientific research or as a comprehensive benchmark of Apple Silicon or large language model performance.
