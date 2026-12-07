@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 authors = [
-    { name = "Corv0id", email = "mohamedali20865@gmail.com" }
+    { name = "Corv0id", email = "226981474+Corv0id@users.noreply.github.com" }
 ]
 requires-python = ">=3.12"
 dependencies = [
