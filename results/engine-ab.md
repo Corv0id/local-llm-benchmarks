@@ -127,6 +127,25 @@ Both setups solved everything, so this suite measures **speed at equal quality**
 
 **C is faster.** Its 1.5× wall-time advantage over the full benchmark matches the decode-speed gap above. The effective generation rate across all 225 exercises (~79 vs ~127 tok/s) lines up with the code-prompt decode numbers.
 
+### 4. What does a low-memory setup cost? (`benchmarks/run_offload.sh`)
+Posts claim Qwen4-35B-A3B "runs in 6–8 GB". Only about 3B parameters are active per token, but the router picks different experts for every token, so all 35B must be reachable. Low-memory setups keep some experts in memory and stream the rest from somewhere else (system RAM on a PC with a small GPU, the SSD on a Mac).
+
+oMLX has this built in as **MoE expert offload**. It keeps a fraction of each layer's experts resident and reads the rest from the SSD on demand. The routing is unchanged, so output quality is the same; only speed changes.
+
+I ran setup A's MLX build with offload off, at 25% resident and at 10% resident. Each configuration got the same code-prompt speed benchmark (3 runs per point). Memory is the oMLX server's physical footprint after the runs.
+
+| Experts in memory | Memory footprint | Free system memory | Decode, 1K / 16K context | Prefill, 1K / 16K | TTFT at 1K |
+|---|---:|---:|---:|---:|---:|
+| 100% (offload off) | 27 GB | 33% | **90 / 82 tok/s** | 2,062 / 2,664 tok/s | 0.5 s |
+| 25% | 20 GB | 50% | 29 / 31 tok/s | 438 / 1,491 tok/s | 2.5 s |
+| 10% | 17 GB | 56% | 22 / 22 tok/s | 431 / 1,498 tok/s | 2.5 s |
+
+- **Offload is 3–4× slower.** Decode dropped from about 90 tok/s to 29 (25% resident) and 22 (10% resident).
+- **It barely shrinks the footprint.** Even with only 10% of experts resident, oMLX still used 17 GB: the attention layers, embeddings and KV cache stay in memory. Getting to 6–8 GB would take more than expert offload, such as a 2-bit quant.
+- **It hammers the SSD.** At 25% resident, the expert cache hit rate was about 41–54%. A single 256-token reply read 43–49 GB from the SSD at 1K context and 64–79 GB at 16K, more than the whole model file, every request (from the oMLX log).
+
+**Takeaway:** "fits in 6–8 GB" usually means 6–8 GB of *GPU* memory with the experts in 16–32 GB of system RAM, or SSD streaming at a fraction of the speed. It loads, but it isn't the experience the headline implies. On this Mac the full-speed setup needs about 27–33 GB.
+
 ## Limitations
 - **One machine, one day, and a small number of runs** for speed (3 per point) and the suite (3 per task).
 - **The confound** between method and weights/runtime described above.
@@ -140,5 +159,6 @@ Both setups solved everything, so this suite measures **speed at equal quality**
 - `engine-ab.csv`
 - `suite-results.csv`
 - `engine-ab-memory.txt`
+- `offload.csv`, `offload-memory.csv`, `offload.log`
 - `polyglot/<setup>/`
 - pilot runs: `engine-ab-pilot.csv`, `suite-pilot.csv`
