@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-14-18-05-51--engine-ab-A-mlx-mtp/python/exercises/practice/paasio",
+    "testcase": "paasio",
+    "model": "openai/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 360.0308313369751,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": "high",
+    "prompt_tokens": 11138,
+    "completion_tokens": 33798,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "9fbbb29bfbc40af7344423559cfc30ea31184e24"
+        ],
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "d0512e6508a6d245bd3a4dfc23af6e904bc016f5"
+        ]
+    ]
+}

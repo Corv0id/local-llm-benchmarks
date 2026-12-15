@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-15-03-41-44--engine-ab-C-gguf-dflash2/python/exercises/practice/grade-school",
+    "testcase": "grade-school",
+    "model": "openai/Qwen4-35B-A3B-UD-Q4_K_M",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 34.115012645721436,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": "high",
+    "prompt_tokens": 8622,
+    "completion_tokens": 4780,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "74b56815cb18abd76af9c5da5f5e62e6d9c2be71",
+            "7eb35f32dc68e287fb6bd45bf2292ec0ba869f86"
+        ],
+        [
+            "74b56815cb18abd76af9c5da5f5e62e6d9c2be71",
+            "e892730536e5ebb9a79dca7922db9260a2247ef5"
+        ]
+    ]
+}

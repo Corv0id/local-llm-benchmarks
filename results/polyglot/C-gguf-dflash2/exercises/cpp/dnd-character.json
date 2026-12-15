@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-15-03-41-44--engine-ab-C-gguf-dflash2/cpp/exercises/practice/dnd-character",
+    "testcase": "dnd-character",
+    "model": "openai/Qwen4-35B-A3B-UD-Q4_K_M",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 90.17109704017639,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": "high",
+    "prompt_tokens": 15056,
+    "completion_tokens": 11993,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "74b56815cb18abd76af9c5da5f5e62e6d9c2be71",
+            "286343611b65f3c1cabfba286d44550e1f35c6c3"
+        ],
+        [
+            "74b56815cb18abd76af9c5da5f5e62e6d9c2be71",
+            "e41b5d3d5b6141f1e538ebaf587d1a8a332e7627"
+        ],
+        [
+            "74b56815cb18abd76af9c5da5f5e62e6d9c2be71",
+            "4b1f28fb6ca82f41cc149081565d01604c8b743f"
+        ]
+    ]
+}

@@ -1,0 +1,43 @@
+{
+    "testdir": "/benchmarks/2026-12-14-18-05-51--engine-ab-A-mlx-mtp/cpp/exercises/practice/parallel-letter-frequency",
+    "testcase": "parallel-letter-frequency",
+    "model": "openai/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 175.74349188804626,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 2,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": "high",
+    "prompt_tokens": 23461,
+    "completion_tokens": 13852,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "37c71e4e73fc4e958cc9264fa7113a5263b8bee0"
+        ],
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "5d2533f1be4aad0a7c2bbb8d1f52fa1bbb9d4d88"
+        ],
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "acf0ed155ad88c1014a2bfc9717f0a5cc0cb5269"
+        ],
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "9304f8ca5f17322fdaf6ae01d50156d7441a6092"
+        ]
+    ]
+}

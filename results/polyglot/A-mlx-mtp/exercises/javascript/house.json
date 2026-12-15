@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-14-18-05-51--engine-ab-A-mlx-mtp/javascript/exercises/practice/house",
+    "testcase": "house",
+    "model": "openai/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 81.98286247253418,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": "high",
+    "prompt_tokens": 11503,
+    "completion_tokens": 7500,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "569058ba4bab907c8fb1f798afe3501382984d07"
+        ],
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "bb72b7dd92e325a15f0b39f811577708a3f1b1ab"
+        ]
+    ]
+}

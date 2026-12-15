@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-14-18-05-51--engine-ab-A-mlx-mtp/cpp/exercises/practice/grade-school",
+    "testcase": "grade-school",
+    "model": "openai/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        false
+    ],
+    "cost": 0.0,
+    "duration": 52.77841639518738,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 1,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": "high",
+    "prompt_tokens": 6616,
+    "completion_tokens": 4438,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "73b40b7644fb0fd99c45a86052e97dd5cfc3f960"
+        ],
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "9f4c0656bc8921f7cbb25339ff5d9b6972658961"
+        ]
+    ]
+}

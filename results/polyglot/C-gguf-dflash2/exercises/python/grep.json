@@ -1,0 +1,35 @@
+{
+    "testdir": "/benchmarks/2026-12-15-03-41-44--engine-ab-C-gguf-dflash2/python/exercises/practice/grep",
+    "testcase": "grep",
+    "model": "openai/Qwen4-35B-A3B-UD-Q4_K_M",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 42.20536518096924,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 0,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 0,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": "high",
+    "prompt_tokens": 14580,
+    "completion_tokens": 5432,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "74b56815cb18abd76af9c5da5f5e62e6d9c2be71",
+            "fc0f476581637660b087d874fccdebe3adfee3f3"
+        ],
+        [
+            "74b56815cb18abd76af9c5da5f5e62e6d9c2be71",
+            "e6d152441f4e661b9f1ac153cf70cb7e193884ad"
+        ]
+    ]
+}

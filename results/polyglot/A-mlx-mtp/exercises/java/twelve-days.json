@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-14-18-05-51--engine-ab-A-mlx-mtp/java/exercises/practice/twelve-days",
+    "testcase": "twelve-days",
+    "model": "openai/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 68.44776439666748,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": "high",
+    "prompt_tokens": 22267,
+    "completion_tokens": 4466,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "14b3716447b82d5fc78377088d07a44766d14157"
+        ],
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "a1f2c77d5f8f954572c365f88a846e34884b01e7"
+        ],
+        [
+            "93615d4f2e59bf74001eb803e34a3bf6fbc94737",
+            "eb28c0db02a4e71c1a3429c05ecf0cce8929003b"
+        ]
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "testdir": "/benchmarks/2026-12-15-03-41-44--engine-ab-C-gguf-dflash2/go/exercises/practice/scale-generator",
+    "testcase": "scale-generator",
+    "model": "openai/Qwen4-35B-A3B-UD-Q4_K_M",
+    "edit_format": "diff",
+    "tests_outcomes": [
+        false,
+        true
+    ],
+    "cost": 0.0,
+    "duration": 188.08499312400818,
+    "test_timeouts": 0,
+    "commit_hash": "5dc9490",
+    "num_error_outputs": 1,
+    "num_user_asks": 0,
+    "num_exhausted_context_windows": 0,
+    "num_malformed_responses": 1,
+    "syntax_errors": 0,
+    "indentation_errors": 0,
+    "lazy_comments": 0,
+    "reasoning_effort": "high",
+    "prompt_tokens": 15194,
+    "completion_tokens": 25295,
+    "thinking_tokens": null,
+    "chat_hashes": [
+        [
+            "74b56815cb18abd76af9c5da5f5e62e6d9c2be71",
+            "8a39953300f5aac43fd47b190713d7a74d4318e6"
+        ],
+        [
+            "74b56815cb18abd76af9c5da5f5e62e6d9c2be71",
+            "1ac36088a05f99f9312eb6d03b0a5d56a221a9ad"
+        ],
+        [
+            "74b56815cb18abd76af9c5da5f5e62e6d9c2be71",
+            "4a30207e62093afbac81a2eec6c0eeae8c56b5a9"
+        ]
+    ]
+}

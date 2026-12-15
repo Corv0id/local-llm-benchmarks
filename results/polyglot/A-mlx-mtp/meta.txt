@@ -1,0 +1,8 @@
+label: A-mlx-mtp
+model_id: omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX
+started: 2026-12-14T18:05:45Z
+aider_commit: 5dc9490bb35f9729ef2c95d00a19ccd30c26339c
+polyglot_commit: 7e0611e77b54e2dea774cdc0aa00cf9f7ed6144f
+omlx_version: 0.8.6rc2
+args: --edit-format diff --tries 2 --threads 1 --reasoning-effort high 
+finished: 2026-12-15T03:41:24Z

@@ -1,0 +1,169 @@
+[18:42:29] A-mlx-mtp: fresh start
+[18:42:43] A-mlx-mtp speed synthetic 1000
+run 1: prompt_tokens=1217 ttft_s=0.54 prompt_tok_s=2253.57 gen_tok_s=94.32
+run 2: prompt_tokens=1217 ttft_s=0.51 prompt_tok_s=2399.78 gen_tok_s=95.12
+run 3: prompt_tokens=1217 ttft_s=0.5 prompt_tok_s=2420.83 gen_tok_s=95.27
+[18:42:53] A-mlx-mtp speed synthetic 16000
+run 1: prompt_tokens=18717 ttft_s=6.74 prompt_tok_s=2776.71 gen_tok_s=79.82
+run 2: prompt_tokens=18717 ttft_s=6.93 prompt_tok_s=2700.21 gen_tok_s=89.28
+run 3: prompt_tokens=18717 ttft_s=7.0 prompt_tok_s=2672.98 gen_tok_s=84.82
+[18:43:22] A-mlx-mtp speed synthetic 50000
+run 1: prompt_tokens=58379 ttft_s=22.39 prompt_tok_s=2607.68 gen_tok_s=79.47
+run 2: prompt_tokens=58379 ttft_s=22.24 prompt_tok_s=2624.6 gen_tok_s=76.65
+run 3: prompt_tokens=58379 ttft_s=22.85 prompt_tok_s=2554.45 gen_tok_s=80.27
+[18:44:39] A-mlx-mtp speed code 1000
+run 1: prompt_tokens=1079 ttft_s=1.06 prompt_tok_s=1013.42 gen_tok_s=89.04
+run 2: prompt_tokens=1079 ttft_s=0.48 prompt_tok_s=2228.82 gen_tok_s=85.18
+run 3: prompt_tokens=1079 ttft_s=0.48 prompt_tok_s=2230.71 gen_tok_s=90.55
+[18:44:46] A-mlx-mtp speed code 16000
+run 1: prompt_tokens=16036 ttft_s=6.24 prompt_tok_s=2571.23 gen_tok_s=79.62
+run 2: prompt_tokens=16036 ttft_s=6.18 prompt_tok_s=2593.42 gen_tok_s=85.88
+run 3: prompt_tokens=16036 ttft_s=6.22 prompt_tok_s=2577.39 gen_tok_s=88.67
+[18:45:10] A-mlx-mtp speed code 50000
+run 1: prompt_tokens=49965 ttft_s=19.62 prompt_tok_s=2546.36 gen_tok_s=79.71
+run 2: prompt_tokens=49965 ttft_s=20.23 prompt_tok_s=2470.03 gen_tok_s=74.27
+run 3: prompt_tokens=49965 ttft_s=20.21 prompt_tok_s=2472.52 gen_tok_s=76.73
+[18:46:15] A-mlx-mtp suite
+workdir: /var/folders/tt/k9t27fsj7r18y6t9zd3n8hzm0000gn/T/suite-eirnj54b
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t01_intervals,bugfix,1,1,1,0,7.1,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t02_durations,feature,1,1,1,0,9.0,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t03_store,multifile,1,1,1,0,8.2,5,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t04_paginate,bugfix,1,1,1,0,6.2,6,1
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t05_cache_default,bugfix,1,1,1,0,4.5,3,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t06_money,bugfix,1,1,1,0,8.4,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t07_csv_quotes,bugfix,1,1,1,0,6.5,3,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t08_semver,feature,1,1,1,0,11.1,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t09_slugify,feature,1,1,1,0,8.9,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t10_ratelimit,feature,1,1,1,0,8.8,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t11_ini,feature,1,1,1,0,13.5,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t12_eventbus,multifile,1,1,1,0,10.8,5,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t13_pricing,multifile,1,1,1,0,11.7,7,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t14_extract_validate,refactor,1,1,1,0,6.9,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t15_status_enum,refactor,1,1,1,0,6.9,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t16_expr,hard,1,1,1,0,32.9,6,1
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t17_lru_ttl,hard,1,1,1,0,10.2,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t18_overlaps,hard,1,1,1,0,12.5,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t19_dictdiff,hard,1,1,1,0,17.8,5,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t01_intervals,bugfix,2,1,1,0,6.1,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t02_durations,feature,2,1,1,0,8.2,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t03_store,multifile,2,1,1,0,8.1,6,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t04_paginate,bugfix,2,1,1,0,4.8,3,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t05_cache_default,bugfix,2,1,1,0,6.8,5,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t06_money,bugfix,2,1,1,0,7.8,5,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t07_csv_quotes,bugfix,2,1,1,0,9.0,5,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t08_semver,feature,2,1,1,0,11.0,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t09_slugify,feature,2,1,1,0,11.1,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t10_ratelimit,feature,2,1,1,0,8.2,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t11_ini,feature,2,1,1,0,15.3,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t12_eventbus,multifile,2,1,1,0,9.4,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t13_pricing,multifile,2,1,1,0,11.0,3,1
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t14_extract_validate,refactor,2,1,1,0,7.8,5,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t15_status_enum,refactor,2,1,1,0,6.4,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t16_expr,hard,2,1,1,0,21.8,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t17_lru_ttl,hard,2,1,1,0,10.6,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t18_overlaps,hard,2,1,1,0,12.1,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t19_dictdiff,hard,2,1,1,0,11.6,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t01_intervals,bugfix,3,1,1,0,8.3,5,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t02_durations,feature,3,1,1,0,8.9,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t03_store,multifile,3,1,1,0,9.4,6,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t04_paginate,bugfix,3,1,1,0,5.7,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t05_cache_default,bugfix,3,1,1,0,7.0,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t06_money,bugfix,3,1,1,0,8.8,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t07_csv_quotes,bugfix,3,1,1,0,7.4,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t08_semver,feature,3,1,1,0,31.7,13,4
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t09_slugify,feature,3,1,1,0,10.1,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t10_ratelimit,feature,3,1,1,0,8.2,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t11_ini,feature,3,1,1,0,12.4,3,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t12_eventbus,multifile,3,1,1,0,13.1,6,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t13_pricing,multifile,3,1,1,0,10.0,3,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t14_extract_validate,refactor,3,1,1,0,9.5,5,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t15_status_enum,refactor,3,1,1,0,6.7,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t16_expr,hard,3,1,1,0,21.2,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t17_lru_ttl,hard,3,1,1,0,9.7,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t18_overlaps,hard,3,1,1,0,13.8,4,0
+A-mlx-mtp,omlx/omko-ai--Qwen4-35B-A3B-AppleSilicon-48GB-MLX:medium,t19_dictdiff,hard,3,1,1,0,13.7,4,0
+[18:56:26] C-gguf-dflash2: fresh start
+[18:56:40] C-gguf-dflash2 speed synthetic 1000
+run 1: prompt_tokens=1219 ttft_s=0.44 prompt_tok_s=2764.98 gen_tok_s=165.35
+run 2: prompt_tokens=1219 ttft_s=0.42 prompt_tok_s=2919.61 gen_tok_s=154.12
+run 3: prompt_tokens=1219 ttft_s=0.42 prompt_tok_s=2895.92 gen_tok_s=147.34
+[18:56:46] C-gguf-dflash2 speed synthetic 16000
+run 1: prompt_tokens=18719 ttft_s=6.71 prompt_tok_s=2787.74 gen_tok_s=128.41
+run 2: prompt_tokens=18719 ttft_s=6.79 prompt_tok_s=2757.75 gen_tok_s=116.54
+run 3: prompt_tokens=18719 ttft_s=6.9 prompt_tok_s=2714.85 gen_tok_s=128.22
+[18:57:10] C-gguf-dflash2 speed synthetic 50000
+run 1: prompt_tokens=58381 ttft_s=22.69 prompt_tok_s=2572.69 gen_tok_s=118.81
+run 2: prompt_tokens=58381 ttft_s=22.62 prompt_tok_s=2581.03 gen_tok_s=111.29
+run 3: prompt_tokens=58381 ttft_s=22.62 prompt_tok_s=2580.75 gen_tok_s=125.02
+[18:58:24] C-gguf-dflash2 speed code 1000
+run 1: prompt_tokens=1081 ttft_s=0.44 prompt_tok_s=2432.9 gen_tok_s=122.59
+run 2: prompt_tokens=1081 ttft_s=0.39 prompt_tok_s=2796.46 gen_tok_s=125.21
+run 3: prompt_tokens=1081 ttft_s=0.39 prompt_tok_s=2794.24 gen_tok_s=124.4
+[18:58:28] C-gguf-dflash2 speed code 16000
+run 1: prompt_tokens=16038 ttft_s=5.94 prompt_tok_s=2700.33 gen_tok_s=122.02
+run 2: prompt_tokens=16038 ttft_s=5.89 prompt_tok_s=2725.03 gen_tok_s=123.12
+run 3: prompt_tokens=16038 ttft_s=5.91 prompt_tok_s=2712.62 gen_tok_s=111.64
+[18:58:50] C-gguf-dflash2 speed code 50000
+run 1: prompt_tokens=49967 ttft_s=19.39 prompt_tok_s=2577.11 gen_tok_s=117.65
+run 2: prompt_tokens=49967 ttft_s=19.59 prompt_tok_s=2551.19 gen_tok_s=100.47
+run 3: prompt_tokens=49967 ttft_s=19.52 prompt_tok_s=2559.31 gen_tok_s=104.13
+[18:59:51] C-gguf-dflash2 suite
+workdir: /var/folders/tt/k9t27fsj7r18y6t9zd3n8hzm0000gn/T/suite-ahtv6iwb
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t01_intervals,bugfix,1,1,1,0,5.0,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t02_durations,feature,1,1,1,0,4.4,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t03_store,multifile,1,1,1,0,4.6,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t04_paginate,bugfix,1,1,1,0,2.8,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t05_cache_default,bugfix,1,1,1,0,3.0,3,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t06_money,bugfix,1,1,1,0,5.8,5,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t07_csv_quotes,bugfix,1,1,1,0,3.4,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t08_semver,feature,1,1,1,0,8.0,6,1
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t09_slugify,feature,1,1,1,0,5.9,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t10_ratelimit,feature,1,1,1,0,5.0,3,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t11_ini,feature,1,1,1,0,6.8,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t12_eventbus,multifile,1,1,1,0,6.0,5,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t13_pricing,multifile,1,1,1,0,5.4,7,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t14_extract_validate,refactor,1,1,1,0,4.1,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t15_status_enum,refactor,1,1,1,0,4.0,7,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t16_expr,hard,1,1,1,0,16.2,7,1
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t17_lru_ttl,hard,1,1,1,0,5.3,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t18_overlaps,hard,1,1,1,0,6.8,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t19_dictdiff,hard,1,1,1,0,9.1,5,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t01_intervals,bugfix,2,1,1,0,3.5,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t02_durations,feature,2,1,1,0,4.1,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t03_store,multifile,2,1,1,0,4.8,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t04_paginate,bugfix,2,1,1,0,3.2,3,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t05_cache_default,bugfix,2,1,1,0,3.2,3,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t06_money,bugfix,2,1,1,0,4.7,3,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t07_csv_quotes,bugfix,2,1,1,0,6.6,6,1
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t08_semver,feature,2,1,1,0,5.5,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t09_slugify,feature,2,1,1,0,5.7,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t10_ratelimit,feature,2,1,1,0,4.2,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t11_ini,feature,2,1,1,0,6.0,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t12_eventbus,multifile,2,1,1,0,5.8,5,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t13_pricing,multifile,2,1,1,0,5.0,3,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t14_extract_validate,refactor,2,1,1,0,4.2,5,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t15_status_enum,refactor,2,1,1,0,3.5,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t16_expr,hard,2,1,1,0,13.8,6,1
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t17_lru_ttl,hard,2,1,1,0,5.0,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t18_overlaps,hard,2,1,1,0,6.3,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t19_dictdiff,hard,2,1,1,0,7.6,5,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t01_intervals,bugfix,3,1,1,0,3.4,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t02_durations,feature,3,1,1,0,5.7,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t03_store,multifile,3,1,1,0,3.1,2,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t04_paginate,bugfix,3,1,1,0,2.8,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t05_cache_default,bugfix,3,1,1,0,3.4,3,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t06_money,bugfix,3,1,1,0,4.3,5,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t07_csv_quotes,bugfix,3,1,1,0,3.6,3,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t08_semver,feature,3,1,1,0,6.4,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t09_slugify,feature,3,1,1,0,4.0,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t10_ratelimit,feature,3,1,1,0,4.6,3,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t11_ini,feature,3,1,1,0,8.5,6,1
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t12_eventbus,multifile,3,1,1,0,5.0,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t13_pricing,multifile,3,1,1,0,6.7,8,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t14_extract_validate,refactor,3,1,1,0,4.3,5,1
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t15_status_enum,refactor,3,1,1,0,4.2,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t16_expr,hard,3,1,1,0,10.1,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t17_lru_ttl,hard,3,1,1,0,5.0,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t18_overlaps,hard,3,1,1,0,5.8,4,0
+C-gguf-dflash2,omlx/Qwen4-35B-A3B-UD-Q4_K_M:medium,t19_dictdiff,hard,3,1,1,0,6.8,4,0
+[19:05:09] phase speed-suite finished

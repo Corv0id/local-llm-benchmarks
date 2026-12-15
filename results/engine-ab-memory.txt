@@ -1,0 +1,12 @@
+A-mlx-mtp|synthetic|1000|30%
+A-mlx-mtp|synthetic|16000|28%
+A-mlx-mtp|synthetic|50000|24%
+A-mlx-mtp|code|1000|31%
+A-mlx-mtp|code|16000|29%
+A-mlx-mtp|code|50000|25%
+C-gguf-dflash2|synthetic|1000|35%
+C-gguf-dflash2|synthetic|16000|34%
+C-gguf-dflash2|synthetic|50000|29%
+C-gguf-dflash2|code|1000|29%
+C-gguf-dflash2|code|16000|28%
+C-gguf-dflash2|code|50000|24%

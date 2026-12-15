@@ -6,6 +6,21 @@ This project documents an engineering experiment exploring how prompt/context le
 
 The project is also intended as a foundation for future experiments in local LLM engineering and, eventually, LLM security and AI security.
 
+## New: Qwen4-35B-A3B, oMLX + MTP vs oMLX + DFlash2
+
+The full write-up is in [`results/engine-ab.md`](results/engine-ab.md). It compares two ways to serve Qwen4-35B-A3B on a 48 GB M5 Pro: the MLX build with its built-in MTP head, and the Unsloth GGUF with a DFlash2 draft model (run through Splash).
+
+| | MLX + MTP | GGUF + DFlash2 |
+|---|---:|---:|
+| Decode on code, 1K / 50K context | 88 / 77 tok/s | 124 / 107 tok/s |
+| 19-task coding-agent suite | 57/57, 202 s | 57/57, 104 s |
+| Aider Polyglot pass@2 (225 exercises) | 61.8% | 62.2% |
+| Polyglot full run | 9 h 36 min | 6 h 15 min |
+
+Both score the same; the DFlash2 setup is 1.4–1.9× faster. The two setups differ in both weights/runtime and speculative-decoding method, so this is a setup-vs-setup result. The write-up explains why.
+
+The rest of this README covers the original Qwen3 8B context-length experiment.
+
 ## Why This Project Exists
 
 I built this environment to better understand how local LLM inference works in practice, including:
