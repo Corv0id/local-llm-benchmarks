@@ -142,7 +142,7 @@ I ran setup A's MLX build with offload off, at 25% resident and at 10% resident.
 
 - **Offload is 3–4× slower.** Decode dropped from about 90 tok/s to 29 (25% resident) and 22 (10% resident).
 - **It barely shrinks the footprint.** Even with only 10% of experts resident, oMLX still used 17 GB: the attention layers, embeddings and KV cache stay in memory. Getting to 6–8 GB would take more than expert offload, such as a 2-bit quant.
-- **It hammers the SSD.** At 25% resident, the expert cache hit rate was about 41–54%. A single 256-token reply read 43–49 GB from the SSD at 1K context and 64–79 GB at 16K, more than the whole model file, every request (from the oMLX log).
+- **It hammers the SSD.** Each request (prompt plus a 256-token reply) read far more than the model file from the SSD, according to the oMLX log. At 25% resident, the expert cache hit rate was 63–72% and each request read 28–30 GB at 1K context and 41–44 GB at 16K. At 10% resident, the hit rate fell to 45–54% and each request read 43–49 GB at 1K and 64–79 GB at 16K.
 
 **Takeaway:** "fits in 6–8 GB" usually means 6–8 GB of *GPU* memory with the experts in 16–32 GB of system RAM, or SSD streaming at a fraction of the speed. It loads, but it isn't the experience the headline implies. On this Mac the full-speed setup needs about 27–33 GB.
 
